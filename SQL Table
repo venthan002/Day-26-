@@ -1,0 +1,11 @@
+CREATE TABLE Department
+(
+    DepartmentID INT PRIMARY KEY,
+    DepartmentName VARCHAR(50)
+);
+
+INSERT INTO Department VALUES
+(1,'IT'),
+(2,'HR'),
+(3,'Finance'),
+(4,'Sales');
